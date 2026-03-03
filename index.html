@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" type="module" defer></script>
+    <title>Lion School</title>
+</head>
+<body>
+    <header>
+        <div class="topoSite">
+            <div class="boxLogo">
+                <img src="./img/logo.png" alt="logo">
+            </div>
+
+            <button class="btnVoltar" id="btnVoltar">
+                <img src="./img/sair.png" alt="sair">
+                <span id="textoBtnVoltar">Sair</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- TELA 1 -->
+        <section class="viewInicial" id="secInicio">
+            <div class="colEsquerda">
+                <div class="textoChamada">
+                    <h1>Escolha um <span>curso</span> para gerenciar</h1>
+                </div>
+
+                <div class="imgDispositivos">
+                    <img src="./img/devices.png" alt="dispositivos">
+                </div>
+            </div>
+
+            <div class="centroImagem">
+                <div class="ilustracaoAluno">
+                    <img src="./img/studant.png" alt="estudante">
+                </div>
+            </div>
+
+            <div class="colDireita">
+                <button>
+                    <div id="btnCursoDS">
+                        <img src="./img/logoDs.png" alt="logoDs">
+                    </div>
+                </button>
+
+                <button>
+                    <div id="btnCursoRedes">
+                        <img src="./img/logoRedes.png" alt="logoRedes">
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- TELA 2 -->
+        <section class="viewCursos" id="secCursos">
+            <div class="tituloPagina">
+                <h1 id="tituloCurso"></h1>
+            </div>
+
+            <div class="listaAlunos" id="listaAlunos"></div>
+        </section>
+
+        <!-- TELA 3 -->
+        <section class="viewPerfil" id="secPerfil">
+            <div class="boxPerfil" id="boxPerfil"></div>
+            <div class="boxEstatisticas" id="boxEstatisticas"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="infosContato">
+            <div>
+                <img src="./img/telefone.png" alt="telefone">
+                <h3>(11) 4774-4700</h3>
+            </div>
+            <div>
+                <img src="./img/icon-email.png" alt="email">
+                <h3>lionschool@gmail.com</h3>
+            </div>
+            <div>
+                <img src="./img/endereco.png" alt="endereco">
+                <h3>Rua tcc, 211, Centro, Jandira</h3>
+            </div>
+        </div>
+
+        <div class="rodapeCopy">
+            <h2>Copyright © 2026 | Kauan Antunes</h2>
+        </div>
+
+        <div class="socialLinks">
+            <img src="./img/Group 7.png" alt="youtube">
+            <img src="./img/twitter.png" alt="twitter">
+            <img src="./img/instagram.png" alt="instagram">
+            <img src="./img/facebook.png" alt="facebook">
+        </div>
+    </footer>
+</body>
+</html>
